@@ -1,8 +1,9 @@
 # 🏨 Grand Palm Hotel — Room Reservation Management System
 
 A desktop hotel reservation and billing system built with Java Swing and
-MySQL, following an MVC-style layered architecture (UI → Controller →
-DAO → Database). 
+MySQL, following an MVC-style layered architecture
+(UI → Controller → DAO → Database).
+
 Built as coursework for Enterprise Application Development.
 
 
