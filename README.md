@@ -1,4 +1,4 @@
-# ---🏨 Grand Palm Hotel — Room Reservation Management System---
+# 🏨 Grand Palm Hotel — Room Reservation Management System
 
 A desktop hotel reservation and billing system built with Java Swing and
 MySQL, following an MVC-style layered architecture (UI → Controller →
@@ -6,7 +6,7 @@ DAO → Database).
 Built as coursework for Enterprise Application Development.
 
 
-# ✨ Features ---------------
+# ✨ Features 
 
 
 Login system with role-based access (Admin / Receptionist)
@@ -57,7 +57,7 @@ HotelReservationSystem/
 └── dist/                          → build output (JAR + libraries)
 
 
- 🛠️ Tech stack
+# 🛠️ Tech stack
 
 
 Java (Swing, NetBeans GUI Builder / Matisse)
@@ -67,7 +67,7 @@ NetBeans IDE with an Ant-based build (no Maven)
 
 
 
-🚀 Getting started
+# 🚀 Getting started
 
 1. Database setup
 
@@ -108,7 +108,7 @@ RoleUsernamePasswordAdminadminadmin123Receptionistreceptionistreception123
 (Adjust to match your actual seeded login credentials if different.)
 
 
-🧾 How reservation status works
+# 🧾 How reservation status works
 
 StatusMeaningActiveRoom is booked, but payment hasn't been recorded yetCompletedPayment has been recorded in full — counts toward revenue and appears in reportsCancelledBooking was cancelled — room is freed back to Available, excluded from revenue/reports
 
@@ -118,7 +118,7 @@ shown always reflect real, settled income rather than pending or cancelled
 bookings.
 
 
-📊 Reports
+# 📊 Reports
 
 The Reservation Summary Report is generated using JasperReports:
 
@@ -130,7 +130,7 @@ bookings never appear in the printed report or its revenue total
 
 
 
-✅ Validation implemented
+# ✅ Validation implemented
 
 
 Customer name cannot be empty
@@ -144,7 +144,7 @@ overlapping dates
 
 
 
-🧩 Design notes
+# 🧩 Design notes
 
 
 Layered architecture: UI screens never talk to the database directly —
