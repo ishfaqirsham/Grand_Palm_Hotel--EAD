@@ -159,7 +159,7 @@ in the UI to show a friendly error dialog instead of crashing.
 
 
 
-📌 Known limitations
+# 📌 Known limitations
 
 
 Each reservation currently supports exactly one full payment (no partial/
